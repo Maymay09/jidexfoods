@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jidex Foods Nig. Ltd | Crunch Into Happiness — Premium Nigerian Snacks</title>
+<meta name="description" content="Jidex Foods Nig. Ltd manufactures premium popcorn, chinchin and chips, proudly made in Nigeria and distributed across the world. Become a distributor today.">
+<meta name="keywords" content="Jidex Foods, Nigerian snacks, popcorn Nigeria, chinchin, plantain chips, potato chips, snack manufacturer Nigeria, snack distributor">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="Jidex Foods Nig. Ltd | Crunch Into Happiness">
+<meta property="og:description" content="Proudly made in Nigeria, enjoyed across the world. Discover Jidex popcorn, chinchin and chips.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1621447504864-d8686e12698c?w=1200&q=80">
+<meta property="og:locale" content="en_NG">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Jidex Foods Nig. Ltd",
+  "description": "Nigerian snack manufacturer producing popcorn, chinchin and chips, distributed locally and internationally.",
+  "brand": [
+    {"@type":"Product","name":"Jidex Popcorn"},
+    {"@type":"Product","name":"Jidex Chinchin"},
+    {"@type":"Product","name":"Jidex Chips"}
+  ]
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ============ LOADER ============ -->
+<div class="loader" id="loader" aria-hidden="true">
+  <div class="loader-bag">
+    <svg viewBox="0 0 120 140" width="90" height="105">
+      <path d="M10 20 L110 20 L100 130 Q60 140 20 130 Z" fill="#D6272C"/>
+      <path d="M10 20 L110 20 L106 40 L14 40 Z" fill="#fff"/>
+      <circle class="crumb" cx="35" cy="70" r="5" fill="#FFD9A0"/>
+      <circle class="crumb" cx="60" cy="90" r="6" fill="#FFD9A0"/>
+      <circle class="crumb" cx="85" cy="65" r="4" fill="#FFD9A0"/>
+    </svg>
+  </div>
+  <p>Crunch Into Happiness</p>
+</div>
+
+<!-- ============ NAVIGATION ============ -->
+<header class="site-header" id="siteHeader">
+  <nav class="nav container">
+    <a href="#home" class="logo">
+      <span class="logo-mark">J</span>
+      <span class="logo-text">Jidex <em>Foods</em></span>
+    </a>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#products">Products</a></li>
+      <li><a href="#why">Why Us</a></li>
+      <li><a href="#distributors">Distributors</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#news">News</a></li>
+      <li><a href="#faq">FAQ</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+
+    <div class="nav-actions">
+      <button class="icon-btn" id="searchToggle" aria-label="Search products">
+        <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+      </button>
+      <button class="icon-btn" id="darkToggle" aria-label="Toggle dark mode">
+        <svg viewBox="0 0 24 24" class="sun"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        <svg viewBox="0 0 24 24" class="moon"><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.5 10.5z"/></svg>
+      </button>
+      <a href="#distribute" class="btn btn-outline nav-cta">Become a Distributor</a>
+      <button class="hamburger" id="hamburger" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- search overlay -->
+  <div class="search-overlay" id="searchOverlay">
+    <div class="search-box">
+      <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+      <input type="text" id="searchInput" placeholder="Search Jidex products… try 'popcorn' or 'chips'">
+      <button id="searchClose" aria-label="Close search">&times;</button>
+    </div>
+    <div class="search-results" id="searchResults"></div>
+  </div>
+</header>
+
+<!-- ============ HERO ============ -->
+<section class="hero has-video" id="home">
+  <div class="hero-bg">
+    <video class="hero-video" autoplay muted loop playsinline poster="https://images.unsplash.com/photo-1621447504864-d8686e12698c?w=1600&q=80">
+      <source src="assets/hero-loop.mp4" type="video/mp4">
+      <source src="assets/hero-loop.webm" type="video/webm">
+    </video>
+    <div class="hero-overlay"></div>
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="crumbs" id="crumbField"></div>
+  </div>
+
+  <div class="hero-inner container">
+    <div class="hero-copy">
+      <span class="eyebrow fade-up">🇳🇬 Made in Nigeria · Loved Everywhere</span>
+      <h1 class="fade-up" style="--d:0.05s">Crunch Into<br><span class="text-outline">Happiness</span></h1>
+      <p class="hero-sub fade-up" style="--d:0.1s">Proudly made in Nigeria, enjoyed across the world.</p>
+      <div class="hero-actions fade-up" style="--d:0.15s">
+        <a href="#products" class="btn btn-primary">View Products</a>
+        <a href="#distribute" class="btn btn-ghost">Become a Distributor</a>
+      </div>
+      <div class="hero-trust fade-up" style="--d:0.2s">
+        <div><strong>15+</strong><span>Years</span></div>
+        <div><strong>500K+</strong><span>Customers</span></div>
+        <div><strong>1,200+</strong><span>Retail Stores</span></div>
+      </div>
+    </div>
+
+    <div class="hero-floats">
+      <div class="float-card fc-1">
+        <img src="https://images.unsplash.com/photo-1578849278619-e73505e9610f?w=400&q=80" alt="Jidex popcorn pack" loading="lazy">
+        <span>Popcorn</span>
+      </div>
+      <div class="float-card fc-2">
+        <img src="https://images.unsplash.com/photo-1599490659213-e2b9527bd087?w=400&q=80" alt="Jidex chinchin pack" loading="lazy">
+        <span>Chinchin</span>
+      </div>
+      <div class="float-card fc-3">
+        <img src="https://images.unsplash.com/photo-1613919113640-25732ec5e61f?w=400&q=80" alt="Jidex chips pack" loading="lazy">
+        <span>Chips</span>
+      </div>
+    </div>
+  </div>
+
+  <a href="#about" class="scroll-cue" aria-label="Scroll down"><span></span></a>
+</section>
+
+<div class="crunch-divider" aria-hidden="true"></div>
+
+<!-- ============ ABOUT ============ -->
+<section class="about" id="about">
+  <div class="container about-grid">
+    <div class="about-media reveal">
+      <img src="https://images.unsplash.com/photo-1621939514649-280e5d9d2f5a?w=800&q=80" alt="Assorted Jidex snacks" loading="lazy">
+      <div class="badge-float">
+        <strong>NAFDAC</strong>
+        <span>Certified Facility</span>
+      </div>
+    </div>
+    <div class="about-copy reveal">
+      <span class="eyebrow">Our Story</span>
+      <h2>About Jidex Foods</h2>
+      <p>Jidex Foods Nig. Ltd is committed to producing delicious, high quality snacks made with carefully selected ingredients. Our products are enjoyed by families, children, schools, supermarkets, and retailers across Nigeria, with a growing distributor network reaching international markets.</p>
+      <p class="muted">From a single production line in Lagos to a nationwide name on supermarket shelves, every Jidex pack carries the same promise: real ingredients, real crunch, real Nigerian craft.</p>
+
+      <div class="stats-grid">
+        <div class="stat">
+          <span class="stat-num" data-target="15" data-suffix="+">0</span>
+          <span class="stat-label">Years of Excellence</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num" data-target="500" data-suffix="K+">0</span>
+          <span class="stat-label">Happy Customers</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num" data-target="1200" data-suffix="+">0</span>
+          <span class="stat-label">Retail Stores</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num" data-target="8" data-suffix="">0</span>
+          <span class="stat-label">Global Distributors</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="crunch-divider flip" aria-hidden="true"></div>
+
+<!-- ============ PRODUCTS ============ -->
+<section class="products" id="products">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Featured Products</span>
+      <h2>A Snack for Every Craving</h2>
+      <p class="muted">Three lines. Nine flavors. One unmistakable crunch.</p>
+    </div>
+
+    <div class="product-filters reveal">
+      <button class="pf-btn active" data-filter="all">All</button>
+      <button class="pf-btn" data-filter="popcorn">Popcorn</button>
+      <button class="pf-btn" data-filter="chinchin">Chinchin</button>
+      <button class="pf-btn" data-filter="chips">Chips</button>
+    </div>
+
+    <div class="product-grid" id="productGrid"></div>
+
+    <div class="compare-toggle reveal">
+      <button class="btn btn-outline" id="compareBtn">Compare Selected Products <span id="compareCount">(0)</span></button>
+      <a class="btn btn-ghost" href="#" id="downloadCatalog">📄 Download Product Catalog</a>
+    </div>
+  </div>
+
+  <!-- comparison modal -->
+  <div class="modal" id="compareModal">
+    <div class="modal-card">
+      <button class="modal-close" id="compareClose">&times;</button>
+      <h3>Compare Products</h3>
+      <div class="compare-table-wrap">
+        <table class="compare-table" id="compareTable"></table>
+      </div>
+    </div>
+  </div>
+
+  <!-- product detail modal -->
+  <div class="modal" id="productModal">
+    <div class="modal-card" id="productModalCard"></div>
+  </div>
+</section>
+
+<!-- Nutrition -->
+<section class="nutrition">
+  <div class="container nutrition-grid">
+    <div class="reveal">
+      <span class="eyebrow">Straight Talk</span>
+      <h2>Nutrition, No Small Print</h2>
+      <p class="muted">Every Jidex pack is quality-checked before it leaves the factory floor. Here's what's inside an average 50g serving.</p>
+      <ul class="nutri-list">
+        <li><span>Energy</span><strong>248 kcal</strong></li>
+        <li><span>Total Fat</span><strong>9.8 g</strong></li>
+        <li><span>Carbohydrates</span><strong>34 g</strong></li>
+        <li><span>Protein</span><strong>4.2 g</strong></li>
+        <li><span>Sodium</span><strong>180 mg</strong></li>
+      </ul>
+    </div>
+    <div class="nutri-visual reveal">
+      <svg viewBox="0 0 200 200" class="nutri-ring">
+        <circle cx="100" cy="100" r="80" class="ring-bg"/>
+        <circle cx="100" cy="100" r="80" class="ring-fg" style="--pct:68"/>
+      </svg>
+      <div class="nutri-ring-label"><strong>0% </strong>Artificial<br>Preservatives</div>
+    </div>
+  </div>
+</section>
+
+<div class="crunch-divider" aria-hidden="true"></div>
+
+<!-- ============ WHY CHOOSE ============ -->
+<section class="why" id="why">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Why Choose Jidex</span>
+      <h2>Built On Six Simple Promises</h2>
+    </div>
+    <div class="why-grid" id="whyGrid"></div>
+  </div>
+</section>
+
+<!-- Certifications -->
+<section class="certs">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Trust &amp; Compliance</span>
+      <h2>Certifications</h2>
+    </div>
+    <div class="cert-row reveal">
+      <div class="cert-chip">NAFDAC Registered</div>
+      <div class="cert-chip">ISO 22000:2018</div>
+      <div class="cert-chip">HACCP Compliant</div>
+      <div class="cert-chip">SON Approved</div>
+    </div>
+  </div>
+</section>
+
+<div class="crunch-divider flip" aria-hidden="true"></div>
+
+<!-- ============ DISTRIBUTORS ============ -->
+<section class="distributors" id="distributors">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Global Reach</span>
+      <h2>Our Distributor Network</h2>
+      <p class="muted">From Lagos to London — find the Jidex partner nearest you.</p>
+    </div>
+
+    <div class="dist-controls reveal">
+      <input type="text" id="distSearch" placeholder="Search distributor, city or country…">
+      <div class="continent-filters" id="continentFilters">
+        <button class="pf-btn active" data-continent="all">All</button>
+        <button class="pf-btn" data-continent="Africa">Africa</button>
+        <button class="pf-btn" data-continent="Europe">Europe</button>
+        <button class="pf-btn" data-continent="North America">North America</button>
+        <button class="pf-btn" data-continent="Middle East">Middle East</button>
+      </div>
+    </div>
+
+    <div class="dist-layout">
+      <div class="world-map reveal">
+        <svg viewBox="0 0 1000 500" id="worldMap" xmlns="http://www.w3.org/2000/svg">
+          <rect width="1000" height="500" fill="none"/>
+          <!-- simplified glowing dot map -->
+          <g id="mapDots"></g>
+        </svg>
+      </div>
+      <div class="dist-list-wrap reveal">
+        <div class="dist-list" id="distList"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Retailer partners marquee -->
+<section class="partners">
+  <div class="container">
+    <p class="partners-label reveal">Trusted on shelves nationwide</p>
+  </div>
+  <div class="marquee reveal">
+    <div class="marquee-track">
+      <span>ShopRite</span><span>Justrite</span><span>SPAR Nigeria</span><span>Ebeano Supermarket</span>
+      <span>MedPlus Mart</span><span>Marina Mall</span><span>Grand Square</span><span>Everyday Market</span>
+      <span>ShopRite</span><span>Justrite</span><span>SPAR Nigeria</span><span>Ebeano Supermarket</span>
+      <span>MedPlus Mart</span><span>Marina Mall</span><span>Grand Square</span><span>Everyday Market</span>
+    </div>
+  </div>
+</section>
+
+<div class="crunch-divider" aria-hidden="true"></div>
+
+<!-- ============ BECOME A DISTRIBUTOR ============ -->
+<section class="distribute" id="distribute">
+  <div class="distribute-bg"></div>
+  <div class="container distribute-grid">
+    <div class="distribute-copy reveal">
+      <span class="eyebrow eyebrow-light">Partner With Us</span>
+      <h2>Bring Jidex To Your Market</h2>
+      <p>We're expanding our distributor family across Africa, Europe, the Middle East and North America. If you have a retail network and a passion for great snacks, let's talk.</p>
+      <ul class="distribute-perks">
+        <li>Competitive wholesale pricing</li>
+        <li>Marketing &amp; branding support</li>
+        <li>Reliable export logistics</li>
+        <li>Dedicated account manager</li>
+      </ul>
+    </div>
+
+    <form class="distribute-form reveal" id="distributeForm">
+      <div class="form-row">
+        <div class="form-group">
+          <label for="companyName">Company Name</label>
+          <input type="text" id="companyName" required placeholder="Acme Distribution Ltd">
+        </div>
+        <div class="form-group">
+          <label for="country">Country</label>
+          <input type="text" id="country" required placeholder="e.g. Ghana">
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label for="fullName">Full Name</label>
+          <input type="text" id="fullName" required placeholder="Your name">
+        </div>
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" required placeholder="you@company.com">
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label for="phone">Phone</label>
+          <input type="tel" id="phone" required placeholder="+234...">
+        </div>
+        <div class="form-group">
+          <label for="experience">Business Experience</label>
+          <select id="experience" required>
+            <option value="">Select…</option>
+            <option>Under 2 years</option>
+            <option>2–5 years</option>
+            <option>5–10 years</option>
+            <option>10+ years</option>
+          </select>
+        </div>
+      </div>
+      <div class="form-group">
+        <label for="message">Message</label>
+        <textarea id="message" rows="4" placeholder="Tell us about your business and target market…"></textarea>
+      </div>
+      <button type="submit" class="btn btn-primary btn-block" id="distributeSubmit">
+        <span class="btn-label">Submit Application</span>
+        <span class="btn-spinner" aria-hidden="true"></span>
+      </button>
+      <p class="form-success" id="formSuccess">✔ Thanks! Our partnerships team will reach out within 48 hours.</p>
+    </form>
+  </div>
+</section>
+
+<!-- ============ GALLERY ============ -->
+<section class="gallery" id="gallery">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Behind The Crunch</span>
+      <h2>Gallery</h2>
+    </div>
+    <div class="gallery-filters reveal">
+      <button class="pf-btn active" data-gfilter="all">All</button>
+      <button class="pf-btn" data-gfilter="popcorn">Popcorn</button>
+      <button class="pf-btn" data-gfilter="chinchin">Chinchin</button>
+      <button class="pf-btn" data-gfilter="chips">Chips</button>
+      <button class="pf-btn" data-gfilter="factory">Factory</button>
+      <button class="pf-btn" data-gfilter="events">Events</button>
+    </div>
+    <div class="masonry" id="masonryGrid"></div>
+  </div>
+  <div class="lightbox" id="lightbox">
+    <button class="lightbox-close" id="lightboxClose">&times;</button>
+    <button class="lightbox-nav prev" id="lightboxPrev">&#10094;</button>
+    <img id="lightboxImg" src="" alt="">
+    <button class="lightbox-nav next" id="lightboxNext">&#10095;</button>
+  </div>
+</section>
+
+<div class="crunch-divider flip" aria-hidden="true"></div>
+
+<!-- ============ TESTIMONIALS ============ -->
+<section class="testimonials">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Voices</span>
+      <h2>What People Say</h2>
+    </div>
+  </div>
+  <div class="testi-track-wrap reveal">
+    <button class="testi-nav prev" id="testiPrev">&#10094;</button>
+    <div class="testi-track" id="testiTrack"></div>
+    <button class="testi-nav next" id="testiNext">&#10095;</button>
+  </div>
+  <div class="testi-dots" id="testiDots"></div>
+</section>
+
+<!-- ============ NEWS ============ -->
+<section class="news" id="news">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Latest News</span>
+      <h2>What's Cooking at Jidex</h2>
+    </div>
+    <div class="news-grid" id="newsGrid"></div>
+  </div>
+</section>
+
+<div class="crunch-divider" aria-hidden="true"></div>
+
+<!-- ============ FAQ ============ -->
+<section class="faq" id="faq">
+  <div class="container faq-grid">
+    <div class="reveal">
+      <span class="eyebrow">Questions</span>
+      <h2>Frequently Asked Questions</h2>
+      <p class="muted">Can't find the answer you need? <a href="#contact">Reach out to our team</a>.</p>
+    </div>
+    <div class="faq-list reveal" id="faqList"></div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="contact" id="contact">
+  <div class="container contact-grid">
+    <div class="contact-info reveal">
+      <span class="eyebrow">Get In Touch</span>
+      <h2>Contact Jidex Foods</h2>
+      <div class="contact-item">
+        <span class="ci-icon">📞</span>
+        <div><strong>Phone</strong><p>+234 803 000 1122</p></div>
+      </div>
+      <div class="contact-item">
+        <span class="ci-icon">✉️</span>
+        <div><strong>Email</strong><p>hello@jidexfoods.ng</p></div>
+      </div>
+      <div class="contact-item">
+        <span class="ci-icon">📍</span>
+        <div><strong>Office Address</strong><p>Plot 14, Industrial Avenue, Ikeja, Lagos, Nigeria</p></div>
+      </div>
+      <div class="contact-item">
+        <span class="ci-icon">🕒</span>
+        <div><strong>Business Hours</strong><p>Mon – Fri: 8am – 6pm · Sat: 9am – 2pm</p></div>
+      </div>
+    </div>
+    <div class="contact-map reveal">
+      <div class="map-placeholder">
+        <span>🗺️ Google Maps — Ikeja, Lagos</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <a href="#home" class="logo">
+        <span class="logo-mark">J</span>
+        <span class="logo-text">Jidex <em>Foods</em></span>
+      </a>
+      <p>Proudly made in Nigeria, enjoyed across the world.</p>
+      <div class="social-row">
+        <a href="#" aria-label="Instagram">IG</a>
+        <a href="#" aria-label="Facebook">FB</a>
+        <a href="#" aria-label="X / Twitter">X</a>
+        <a href="#" aria-label="LinkedIn">IN</a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Quick Links</h4>
+      <a href="#products">Products</a>
+      <a href="#distribute">Distributor</a>
+      <a href="#contact">Contact</a>
+      <a href="#faq">FAQ</a>
+    </div>
+    <div class="footer-col">
+      <h4>Products</h4>
+      <a href="#products">Popcorn</a>
+      <a href="#products">Chinchin</a>
+      <a href="#products">Chips</a>
+    </div>
+    <div class="footer-col newsletter">
+      <h4>Newsletter</h4>
+      <p>Get new flavor drops and distributor news.</p>
+      <form id="newsletterForm">
+        <input type="email" placeholder="Your email" required>
+        <button type="submit" aria-label="Subscribe">→</button>
+      </form>
+      <p class="newsletter-success" id="newsletterSuccess">Subscribed! Welcome to the crunch club. 🎉</p>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <p>&copy; <span id="year"></span> Jidex Foods Nig. Ltd. All rights reserved.</p>
+  </div>
+</footer>
+
+<!-- Floating action buttons -->
+<a href="https://wa.me/2348030001122" class="fab fab-whatsapp" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+  <svg viewBox="0 0 24 24"><path d="M17.5 14.4c-.3-.1-1.6-.8-1.9-.9-.2-.1-.4-.1-.6.1-.2.3-.7.9-.8 1-.2.2-.3.2-.5.1-.3-.1-1.1-.4-2.1-1.3-.8-.7-1.3-1.6-1.4-1.8-.2-.3 0-.4.1-.5l.4-.5c.1-.2.2-.3.3-.4.1-.2 0-.3 0-.5-.1-.1-.6-1.5-.8-2-.2-.5-.4-.5-.6-.5h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s1 2.6 1.1 2.7c.1.2 2 3 4.8 4.2.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.5-.1 1.6-.7 1.9-1.3.2-.6.2-1.1.2-1.3-.1-.1-.3-.2-.6-.3z"/><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2z" fill="none" stroke-width="1.5"/></svg>
+</a>
+<button class="fab fab-quote" id="quoteFab" aria-label="Request a quote">
+  <span>Request<br>a Quote</span>
+</button>
+<button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+
+<!-- Quote modal -->
+<div class="modal" id="quoteModal">
+  <div class="modal-card">
+    <button class="modal-close" id="quoteClose">&times;</button>
+    <h3>Request a Quote</h3>
+    <p class="muted">Tell us what you need and our sales team will get back to you fast.</p>
+    <form id="quoteForm">
+      <div class="form-group">
+        <label for="quoteProduct">Product</label>
+        <select id="quoteProduct">
+          <option>Jidex Popcorn</option>
+          <option>Jidex Chinchin</option>
+          <option>Jidex Chips</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label for="quoteQty">Quantity (cartons)</label>
+        <input type="number" id="quoteQty" min="1" value="50">
+      </div>
+      <div class="form-group">
+        <label for="quoteEmail">Email</label>
+        <input type="email" id="quoteEmail" required placeholder="you@company.com">
+      </div>
+      <button type="submit" class="btn btn-primary btn-block">Send Request</button>
+      <p class="form-success" id="quoteSuccess">✔ Quote request sent — check your inbox shortly.</p>
+    </form>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
